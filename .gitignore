@@ -1,0 +1,72 @@
+# Node / Next.js
+node_modules/
+.next/
+frontend/.next/
+frontend/node_modules/
+
+# Build outputs
+target/
+backend/target/
+build/
+dist/
+out/
+
+# Logs
+logs/
+backend/logs/
+*.log
+*.gz
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# User-specific files
+profile-photos/
+backend/profile-photos/
+cookies.txt
+*.jpg
+*.png
+image.png
+misc/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Package manager
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+backend/*.class
+
+# Testing
+coverage/
+*.lcov
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Spring Boot
+backend/.springBeans
+backend/.sts4-cache/
+
